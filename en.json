@@ -547,6 +547,10 @@
       [
         "Carrier support",
         "[[usos-meridian]] (Ostanian)"
+      ],
+      [
+        "Armored battalion",
+        "[[hydra]]"
       ]
     ],
     "sections": [
@@ -581,7 +585,8 @@
       "nereus-komando",
       "mizrak",
       "lerya-deniz-ussu",
-      "usos-meridian"
+      "usos-meridian",
+      "hydra"
     ],
     "imageKey": "patch-aigaion",
     "draft": false
@@ -1829,6 +1834,10 @@
       [
         "Associated unit",
         "[[aigaion]] · [[nereus-komando]]"
+      ],
+      [
+        "Embarked armor",
+        "[[hydra]]"
       ]
     ],
     "sections": [
@@ -1839,7 +1848,8 @@
     ],
     "related": [
       "elonya",
-      "aigaion"
+      "aigaion",
+      "hydra"
     ],
     "imageKey": "veh-nereus",
     "draft": false
@@ -2523,6 +2533,10 @@
       [
         "Unit insignia",
         "An open parachute canopy and outstretched wings represent the airborne mission; the number 9 identifies the brigade."
+      ],
+      [
+        "Armor",
+        "The armor detachment that used to sit in the brigade's motor pool was raised as a separate battalion in 2036: [[hydra]]. Its tanks, heavy armor and howitzer moved to the new unit, and the brigade returned to its airborne role."
       ]
     ],
     "related": [
@@ -2534,7 +2548,8 @@
       "aigaion",
       "nereus-komando",
       "kriz",
-      "demir-iz"
+      "demir-iz",
+      "hydra"
     ],
     "imageKey": "patch-iris-indirme",
     "draft": false
@@ -4470,7 +4485,8 @@
       "skyfortress-4",
       "kartal-7",
       "simsek-iii",
-      "day-night-cycle"
+      "day-night-cycle",
+      "winter-event"
     ],
     "imageKey": "file:shift-system.jpg"
   },
@@ -4581,7 +4597,7 @@
     "title": "Divisions and ranks",
     "category": "Game systems",
     "desc": "The units players can join, their sub-units and the rank requirements for vehicles.",
-    "lead": "Players of the Skyfortress Military Facility game choose a division on the team selection screen, which has three columns: ARMED FORCES, FACILITY STAFF and HOSTILES. Each division is a separate team with its own spawn point, uniform and vehicles. Capacity is enforced only by the server and never shown on screen.",
+    "lead": "Players of the Skyfortress Military Facility game choose a division on the team selection screen, which has four columns: ARMED FORCES, FACILITY STAFF, HOSTILES and CIVILIANS. Each division is a separate team with its own spawn point, uniform and vehicles. Capacity is enforced only by the server and never shown on screen.",
     "facts": [
       [
         "Armed forces",
@@ -4593,7 +4609,11 @@
       ],
       [
         "Hostiles",
-        "8th Nereus Naval Commandos · 9th Iris Airborne Brigade · 38th Gorgon Strike Detachment · 28th Zephyr Mobile Air Defense Battalion"
+        "8th Nereus Naval Commandos · 9th Iris Airborne Brigade · 38th Gorgon Strike Detachment · 28th Zephyr Mobile Air Defense Battalion · 246th Hydra Amphibious Armor Battalion"
+      ],
+      [
+        "Civilians",
+        "Tourists"
       ],
       [
         "Switching",
@@ -4615,7 +4635,11 @@
       ],
       [
         "Hostiles",
-        "The Elonya attackers are [[nereus-komando]], [[iris-indirme]], [[mizrak]], and [[ucaksavar]]."
+        "The Elonya attackers are [[nereus-komando]], [[iris-indirme]], [[mizrak]], [[ucaksavar]] and [[hydra]]. Hydra took over the tanks, heavy armor and howitzer that the Iris Airborne Brigade used to field; it is unlocked by reaching rank 5 in Iris or with a game pass."
+      ],
+      [
+        "Civilians",
+        "Tourists are neutral civilians on holiday at the Grand Hotel in [[karadere-village]]. They carry no weapons, have no ranks and are on nobody's side, although both sides can shoot them and the [[aia]] can detain them. They can rent a car from the village car park and tour the coast."
       ],
       [
         "Ranks and vehicle access",
@@ -4641,7 +4665,10 @@
       "aia",
       "22nd-srs",
       "mizrak",
-      "ucaksavar"
+      "ucaksavar",
+      "hydra",
+      "winter-event",
+      "karadere-village"
     ],
     "imageKey": "file:divisions-and-ranks.jpg"
   },
@@ -7286,6 +7313,142 @@
       "aia"
     ],
     "imageKey": "classified-seal",
+    "draft": false
+  },
+  "hydra": {
+    "title": "246th Hydra Amphibious Armor Battalion",
+    "category": "Units",
+    "desc": "Elonia's amphibious armor battalion, raised for the landing on Sarpburun.",
+    "lead": "The 246th Hydra Amphibious Armor Battalion is the armored spearhead of [[elonya]]'s landing on [[sarpburun]]. Its crews swim amphibious assault vehicles ashore from the landing ship [[nereus-cikarma]] and bring tanks and heavy guns onto the beach by landing craft. The battalion sailed with the [[aigaion]] during [[kriz]].",
+    "facts": [
+      [
+        "Country",
+        "[[elonya]]"
+      ],
+      [
+        "Unit type",
+        "Amphibious armored battalion"
+      ],
+      [
+        "Nickname",
+        "Hydra"
+      ],
+      [
+        "Formed",
+        "2036, in nineteen days after [[sarpburun-dosyasi]]"
+      ],
+      [
+        "Base",
+        "[[nereus-cikarma]]"
+      ],
+      [
+        "Naval group",
+        "[[aigaion]]"
+      ],
+      [
+        "Emblem",
+        "Three-headed sea serpent with a tank, \"246\""
+      ],
+      [
+        "Motto",
+        "Cut one head. Two come ashore."
+      ]
+    ],
+    "sections": [
+      [
+        "Origins",
+        "For eleven years the battalion had no name. It was the armor detachment of [[iris-indirme]]: about forty vehicles parked at the far end of the brigade's motor pool, borrowed for exercises and returned dirty. The paratroopers called them \"ballast\".\n\nWhen [[sarpburun-dosyasi]] reached Lerya, the detachment was given a number, a flag and fresh paint within a week. The 246th Amphibious Armor Battalion was stood up in nineteen days. The crews chose the emblem themselves: a three-headed hydra, for a unit that had been cut from every budget for a decade and kept growing back."
+      ],
+      [
+        "The crossing",
+        "The battalion loaded at Pelagos Naval Base before sunrise, in a single column with lights off, into the well deck of [[nereus-cikarma]], while the frigates of the [[aigaion]] waited outside the breakwater. The swimming vehicles went in last so that they could leave first; the heavy vehicles were chained down behind them.\n\nThe crossing of the [[kalyon-denizi]] is about 180 kilometres. The orders were opened at sea, in the second hour. Officially, Hydra is the spearhead of a \"preventive defense\": the first steel on Landing Beach, breaking the shore defenses and holding the road open for the forces behind it. Every vehicle commander was also shown a photograph of the launch pad at [[skyfortress-4]] with [[kartal-7]] standing on it."
+      ],
+      [
+        "Vehicles",
+        "Swimming vehicles leave NEREUS through the stern gate: the THALASSA amphibious assault vehicle and the KORAX amphibious infantry fighting vehicle, together with TOXOTIS and KERVEROS. Heavier vehicles come ashore by landing craft: the LYKOS tracked infantry fighting vehicle, the TITAN, KRONOS and ACHILLEAS tanks, and the KERAVNOS self-propelled howitzer with its 203 mm gun."
+      ],
+      [
+        "Emblem",
+        "A three-headed sea serpent on a shield, with a tank silhouette in front of it and \"246\" on the lower band, in sea green, bronze and dark navy. A round version is worn as a sleeve patch."
+      ],
+      [
+        "In the game",
+        "Hydra is an independent division in the HOSTILES column of the Skyfortress Military Facility game. It is unlocked by reaching rank 5 in the Iris Airborne Brigade or with a game pass. Players spawn in the hall of NEREUS near the stern, next to the ARMOR CREW ARMORY. The division has twelve ranks, from Armor Recruit to Battalion Commander; it carries the KY5 carbine (KY5A2 from rank 8) and the KY9 pistol, and has no anti-tank weapons.\n\nThe swimming vehicles are called from the stern bay of NEREUS and drive straight into the water; tanks and the howitzer are called onto the landing craft in the well deck. On ACHILLEAS and TOXOTIS the driver fires the main gun, as in the [[demir-iz]] tanks. The tanks, heavy armor and howitzer that the Iris Airborne Brigade used to field now belong to Hydra. See [[divisions-and-ranks]]."
+      ]
+    ],
+    "related": [
+      "elonya",
+      "aigaion",
+      "nereus-cikarma",
+      "iris-indirme",
+      "nereus-komando",
+      "sarpburun",
+      "kriz",
+      "divisions-and-ranks"
+    ],
+    "imageKey": "patch-hydra",
+    "draft": false
+  },
+  "winter-event": {
+    "title": "Winter Event 2026",
+    "category": "Game systems",
+    "desc": "The seasonal winter event in the game, running until 3 January 2027.",
+    "lead": "Winter has come to [[sarpburun]]. Until the end of 3 January 2027 (UTC), the Skyfortress Military Facility game runs a seasonal event with three ways to earn rewards: daily gifts, a snowman hunt and gifts dropped by Santa. Every reward earned during the event is kept permanently; none can be earned after it ends.",
+    "facts": [
+      [
+        "Dates",
+        "4 December 2026 to 3 January 2027 (UTC)"
+      ],
+      [
+        "Paths",
+        "Daily gifts · Snowman hunt · Santa gifts"
+      ],
+      [
+        "Grand prize",
+        "FROST weapon skin"
+      ],
+      [
+        "Panel",
+        "Snowflake button: WINTER EVENT"
+      ],
+      [
+        "Festive menus",
+        "Until 10 January 2027"
+      ]
+    ],
+    "sections": [
+      [
+        "Snow on the peninsula",
+        "Snow covers the ground, roofs, roadsides and trees across the map. Players leave footprints in the snow and vehicles leave tyre and track marks that fade after a while. Christmas trees stand at the spawn points, and the loading screen and main menu are decorated for the holidays."
+      ],
+      [
+        "Daily gifts",
+        "A gift box opens on the first spawn of each event day and gives 100 XP to the current division. Days are counted, not chained, so missing a day does not reset progress.\n\n3 days: SANTA HAT · 7 days: WINTER 2026 TAG · 14 days: FUR USHANKA · 21 days: SNOW CAMO CAPE"
+      ],
+      [
+        "Snowman hunt",
+        "Ten snowmen are hidden in ten different regions of the map, outside the bases and reachable by both sides. Press E to knock one down; each gives 25 XP and disappears only for the player who knocked it over.\n\n5 snowmen: SNOWBALL EMOTE, which can only be thrown while standing on snow · 10 snowmen: SNOWMOBILE"
+      ],
+      [
+        "Santa gifts",
+        "Santa's sleigh crosses the sky on every server every 20 minutes and drops eight gifts by parachute along its path, spread across the map. A gift stays on the ground for eight minutes and has no map marker; a small light and the sound of bells give it away. Each player can collect each gift once with E.\n\n10 gifts: XMAS CAMO, a red, green and white woodland finish for vehicles · 25 gifts: FESTIVE KIT"
+      ],
+      [
+        "Grand prize",
+        "Players who open 14 daily gifts, knock down all 10 snowmen and collect 10 Santa gifts unlock the FROST weapon skin."
+      ],
+      [
+        "Secrets",
+        "The event panel does not list everything. Players say there is more to find on the peninsula this winter."
+      ]
+    ],
+    "related": [
+      "shift-system",
+      "divisions-and-ranks",
+      "vehicle-bays",
+      "sarpburun",
+      "day-night-cycle"
+    ],
     "draft": false
   }
 }
